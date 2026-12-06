@@ -1,0 +1,2 @@
+epoca,loss_treino,loss_val,iou,dice,precisao,recall,lr,segundos
+0,1.105794,3.421665,0.447525,0.618331,0.455333,0.963094,1.00e-03,3.5

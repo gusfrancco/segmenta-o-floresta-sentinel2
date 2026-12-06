@@ -1,0 +1,134 @@
+{
+  "config": {
+    "manifesto": "/content/drive/MyDrive/tcc_desmatamento/manifesto.csv",
+    "saida": "/content/drive/MyDrive/tcc_desmatamento/pesos",
+    "tag": "t1",
+    "ckpt": null,
+    "splits": [
+      "Test"
+    ],
+    "biomas": null,
+    "encoder": null,
+    "batch": 4,
+    "workers": 2,
+    "limiar": 0.5
+  },
+  "checkpoint": "/content/drive/MyDrive/tcc_desmatamento/pesos/t1_melhor.pt",
+  "epoca": 24,
+  "n_imagens": 40,
+  "metricas": {
+    "floresta": {
+      "iou": 0.9283623696554018,
+      "dice": 0.9628505350073804,
+      "precisao": 0.974133800395129,
+      "recall": 0.9518256618927741
+    },
+    "nao_floresta": {
+      "iou": 0.9509256437943508,
+      "dice": 0.9748456040025162,
+      "precisao": 0.9672594699858109,
+      "recall": 0.982551673474678
+    },
+    "pixels": {
+      "tn": 6094995,
+      "fp": 108236,
+      "fn": 206308,
+      "tp": 4076221
+    }
+  },
+  "baseline_tudo_floresta": {
+    "floresta": {
+      "iou": 0.40841379165649416,
+      "dice": 0.5799627837727174,
+      "precisao": 0.40841379165649416,
+      "recall": 1.0
+    },
+    "nao_floresta": {
+      "iou": 0.0,
+      "dice": 0.0,
+      "precisao": 0.0,
+      "recall": 0.0
+    },
+    "pixels": {
+      "tn": 0,
+      "fp": 6203231,
+      "fn": 0,
+      "tp": 4282529
+    }
+  },
+  "fracao_real_floresta": 0.40841379165649416,
+  "varredura_limiar": [
+    {
+      "limiar": 0.3,
+      "iou_floresta": 0.9305990500927311,
+      "iou_nao_floresta": 0.9509622567959297,
+      "prec_floresta": 0.9568949235980516,
+      "rec_floresta": 0.9713171819735488,
+      "rec_nao_floresta": 0.9697929998092929
+    },
+    {
+      "limiar": 0.35,
+      "iou_floresta": 0.9313453928328231,
+      "iou_nao_floresta": 0.9519067136548492,
+      "prec_floresta": 0.9621851932678545,
+      "rec_floresta": 0.966730406262281,
+      "rec_nao_floresta": 0.973770443177112
+    },
+    {
+      "limiar": 0.4,
+      "iou_floresta": 0.9311714309025887,
+      "iou_nao_floresta": 0.9521606594022871,
+      "prec_floresta": 0.9666822696882563,
+      "rec_floresta": 0.9620471922081555,
+      "rec_nao_floresta": 0.9771087035127339
+    },
+    {
+      "limiar": 0.45,
+      "iou_floresta": 0.9301559918276703,
+      "iou_nao_floresta": 0.951812256104473,
+      "prec_floresta": 0.9706245921003152,
+      "rec_floresta": 0.957098947841334,
+      "rec_nao_floresta": 0.9800026792489269
+    },
+    {
+      "limiar": 0.5,
+      "iou_floresta": 0.9283766576714927,
+      "iou_nao_floresta": 0.9509329769387846,
+      "prec_floresta": 0.9741096673427759,
+      "rec_floresta": 0.9518637235147737,
+      "rec_nao_floresta": 0.9825342631928425
+    },
+    {
+      "limiar": 0.55,
+      "iou_floresta": 0.9259409977384158,
+      "iou_nao_floresta": 0.9496176694194759,
+      "prec_floresta": 0.9773184722930316,
+      "rec_floresta": 0.9462756702873466,
+      "rec_nao_floresta": 0.9848387074413317
+    },
+    {
+      "limiar": 0.6,
+      "iou_floresta": 0.922604753402711,
+      "iou_nao_floresta": 0.9477190819019625,
+      "prec_floresta": 0.9802476277991191,
+      "rec_floresta": 0.9400816666974118,
+      "rec_nao_floresta": 0.9869222990406129
+    },
+    {
+      "limiar": 0.65,
+      "iou_floresta": 0.9182788276582647,
+      "iou_nao_floresta": 0.9451978718332255,
+      "prec_floresta": 0.9829441016063418,
+      "rec_floresta": 0.9331474462869954,
+      "rec_nao_floresta": 0.9888216318238028
+    },
+    {
+      "limiar": 0.7,
+      "iou_floresta": 0.9128236280901131,
+      "iou_nao_floresta": 0.9419887194837323,
+      "prec_floresta": 0.9854826679639052,
+      "rec_floresta": 0.9252656549436092,
+      "rec_nao_floresta": 0.9905900650806008
+    }
+  ]
+}

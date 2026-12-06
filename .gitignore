@@ -1,0 +1,18 @@
+# dados (regeneráveis a partir do Zenodo)
+dados/
+*.rar
+*.tif
+*.npy
+
+# pesos (grandes demais para o GitHub)
+pesos/*.pt
+pesos/*.pth
+
+# lixo de Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# sistema
+.DS_Store
+Thumbs.db

@@ -11,7 +11,7 @@ Trabalho desenvolvido para a disciplina de Deep Learning.
 ## Conjunto de dados
 
 **Amazon and Atlantic Forest image datasets for semantic segmentation**
-(BRAGAGNOLO; SILVA; GRZYBOWSKI, 2021) — DOI
+(BRAGAGNOLO; SILVA; GRZYBOWSKI, 2021) - DOI
 [10.5281/zenodo.4498086](https://doi.org/10.5281/zenodo.4498086), licença CC-BY-4.0.
 
 | Característica | Valor |
@@ -26,7 +26,7 @@ Trabalho desenvolvido para a disciplina de Deep Learning.
 
 Observação: a descrição oficial do conjunto afirma que as bandas foram
 convertidas para 8 bits e que as máscaras são PNG em 0/255. A inspeção dos
-arquivos mostrou outra realidade — `uint16` com valores até 8.368 e máscaras
+arquivos mostrou outra realidade - `uint16` com valores até 8.368 e máscaras
 TIFF binárias em 0/1. A normalização adotada é `pixel / 10000`.
 <p align="center"><img src="figuras/passo1_bandas.png" width="760"></p>
 <p align="center"><em>Verificação das bandas: composição RGB, falsa-cor com o NIR no vermelho e máscara de referência.</em></p>
@@ -39,8 +39,8 @@ TIFF binárias em 0/1. A normalização adotada é `pixel / 10000`.
 
 | Experimento | Conjunto de avaliação | Imagens | IoU floresta | IoU não-floresta |
 |---|---|---|---|---|
-| T1 — split oficial | teste | 40 | 0,928 | 0,951 |
-| T2 — Amazônia → Mata Atlântica | validação + teste | 120 | 0,760 | 0,857 |
+| T1 - split oficial | teste | 40 | 0,928 | 0,951 |
+| T2 - Amazônia → Mata Atlântica | validação + teste | 120 | 0,760 | 0,857 |
 <p align="center"><img src="figuras/t1_curvas.png" width="760"></p>
 <p align="center"><em>Curvas de perda e IoU por época no split oficial.</em></p>
 
